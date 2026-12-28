@@ -1,0 +1,6 @@
+carrier_name_clean,shipment_count,flagged_rows,mismatch_rate,cost_variance_usd_sum,cost_variance_usd_median,cost_variance_usd_mean,variance_pct_sum,variance_pct_median,variance_pct_mean,transit_time_sum,transit_time_median,transit_time_mean
+Maersk,5,2,40.0,530.5,120.0,106.1,22.42,5.0,4.48,68,7.0,13.6
+Royal Air Maroc Cargo,2,1,50.0,330.0,165.0,165.0,7.63,3.82,3.82,21,10.5,10.5
+Garland,2,1,50.0,180.25,90.12,90.12,8.95,4.48,4.48,22,11.0,11.0
+Turkish Cargo,3,2,66.7,170.75,30.75,56.92,1.61,2.12,0.54,6,2.0,2.0
+CMA CGM,3,2,66.7,0.0,0.0,0.0,0.0,0.0,0.0,10,2.0,3.33

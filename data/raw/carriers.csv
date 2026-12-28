@@ -1,0 +1,7 @@
+carrier_id,carrier_name,mode,service_tier
+1001,Maersk,maritime,economy
+1002,CMA-CGM,maritime,express
+1003,Turkish Cargo,air,standard
+1004,Garland,maritime,express
+1005,Royal Air Maroc Cargo,air,economy
+1006,MAERSK,maritime,express
