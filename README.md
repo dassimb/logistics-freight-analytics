@@ -1,6 +1,9 @@
 # Logistics Freight Analytics
 
 End-to-end Python and Pandas audit of carrier cost variance, transit duration, and master-data governance, culminating in a BI-ready scorecard export (`outputs/carrier_scorecard.csv`).
+## Dashboard Preview
+
+![Power BI Carrier Scorecard](dashboard/powerbi_carrier_scorecard.png)
 
 ## Project Structure
 
