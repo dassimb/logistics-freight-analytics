@@ -5,6 +5,9 @@ End-to-end Python and Pandas audit of carrier cost variance, transit duration, a
 
 ![Power BI Carrier Scorecard](dashboard/powerbi_carrier_scorecard.png)
 
+- Packaged Tableau workbook (`.hyper` extract): [dashboard/freight_carrier_scorecard.twbx](dashboard/freight_carrier_scorecard.twbx)
+- Unpackaged Tableau workbook: [dashboard/freight_carrier_scorecard.twb](dashboard/freight_carrier_scorecard.twb)
+
 ## Project Structure
 
 - `notebooks/01_data_cleaning.ipynb` — Carrier name normalization and shipment record cleaning.
@@ -13,13 +16,9 @@ End-to-end Python and Pandas audit of carrier cost variance, transit duration, a
 
 ## Carrier Scorecard Summary
 
-| Carrier | Shipments | Flagged Rows | Mismatch Rate | Cost Variance Sum (USD) | Cost Variance Median (USD) | Transit Time Sum (Days) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Maersk | 5 | 2 | 40.0% | 530.50 | 120.00 | 68 |
-| Royal Air Maroc Cargo | 2 | 1 | 50.0% | 330.00 | 165.00 | 21 |
-| Garland | 2 | 1 | 50.0% | 180.25 | 90.12 | 22 |
-| Turkish Cargo | 3 | 2 | 66.7% | 170.75 | 30.75 | 6 |
-| CMA CGM | 3 | 2 | 66.7% | 0.00 | 0.00 | 10 |
+- **Total Shipments:** 15
+- **Total Cost Variance:** $1,211.50
+- **Flagged Rows:** 8
 
 ## Key Findings
 
